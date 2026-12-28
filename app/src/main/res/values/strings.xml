@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">StudioHub</string>
+    <string name="tab_ai_studio">AI Studio</string>
+    <string name="tab_github">GitHub</string>
+    <string name="action_reload">Recargar página</string>
+    <string name="action_stop_loading">Detener carga</string>
+    <string name="action_go_back">Volver atrás</string>
+    <string name="status_loading">Cargando…</string>
+    <string name="cd_ai_studio_icon">Pestaña de Google AI Studio</string>
+    <string name="cd_github_icon">Pestaña de GitHub</string>
+    <string name="cd_geckoview_browser">Contenido web de la pestaña activa</string>
+    <string name="download_started">Descargando %1$s…</string>
+    <string name="download_completed">Descarga completada: %1$s</string>
+    <string name="download_failed">Error al descargar %1$s</string>
+    <string name="apk_installer_failed">No se pudo abrir el instalador de APK</string>
+    <string name="action_github_settings">Configurar URL de GitHub</string>
+    <string name="dialog_github_url_title">URL de GitHub</string>
+    <string name="dialog_github_url_description">Guarda la URL de tu repositorio para cargarla por defecto en la pestaña GitHub.</string>
+    <string name="dialog_github_url_label">URL del repositorio</string>
+    <string name="dialog_github_url_placeholder">https://github.com/usuario/repositorio</string>
+    <string name="dialog_github_url_invalid">Ingresa una URL válida (https://…)</string>
+    <string name="action_save">Guardar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_reset">Restablecer</string>
+    <string name="github_url_saved">URL de GitHub guardada</string>
+</resources>

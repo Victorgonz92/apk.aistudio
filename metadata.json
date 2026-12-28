@@ -1,0 +1,6 @@
+{
+  "name": "StudioHub",
+  "description": "Minimalist full-screen dual-tab GeckoView browser wrapper for Google AI Studio and GitHub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
